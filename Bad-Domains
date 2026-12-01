@@ -233,3 +233,5 @@ brandstructure.net
 *.workers.dev
 workers.dev
 mahara-committee-availability.mahara-nmdc-availability.workers.dev
+nmdcmahara.mahara-nmdc-availability.workers.dev
+maharaportal.mahara-nmdc-availability.workers.dev
