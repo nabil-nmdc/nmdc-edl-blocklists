@@ -230,4 +230,6 @@ corp-internal.co
 *.corp-internal.co
 brandstructure.net
 *.brandstructure.net
-
+*.workers.dev
+workers.dev
+mahara-committee-availability.mahara-nmdc-availability.workers.dev
