@@ -235,3 +235,9 @@ workers.dev
 mahara-committee-availability.mahara-nmdc-availability.workers.dev
 nmdcmahara.mahara-nmdc-availability.workers.dev
 maharaportal.mahara-nmdc-availability.workers.dev
+channelpl.com
+*.channelpl.com
+explorclk.com
+corefutureforge.surf
+*.explorclk.com
+*.corefutureforge.surf
